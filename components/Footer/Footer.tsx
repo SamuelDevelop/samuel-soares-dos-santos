@@ -13,7 +13,7 @@ function Footer(){
                 <SocialMedias/>
 
                 <div className={styles.info}>
-                    <a>SamuelDevelop</a>
+                    <a href="https://github.com/SamuelDevelop" target="_blank" rel="noopener noreferrer">SamuelDevelop</a>
                     <p>2026</p>
                 </div>
                 
