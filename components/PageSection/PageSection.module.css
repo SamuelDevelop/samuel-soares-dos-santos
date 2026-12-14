@@ -3,7 +3,7 @@
     display: flex;
     align-items: center;
 
-    width: 100vw;
+    width: 100%;
     box-sizing: border-box;
 
     gap: 0.5rem;
@@ -74,4 +74,35 @@
 
 .contextCenter > p{
     max-width: 70%;
+}
+
+@media (max-width: 700px) {
+    .pageSection {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 2.25rem 1.25rem;
+    }
+
+    .context,
+    .contextLeft,
+    .contextRight,
+    .contextCenter {
+        width: 100%;
+        align-items: stretch;
+    }
+
+    .context > p,
+    .contextCenter > p {
+        max-width: 100%;
+    }
+
+    .contextRight * {
+        text-align: left;
+    }
+}
+
+@media (max-width: 380px) {
+    .pageSection {
+        padding-inline: 1rem;
+    }
 }
