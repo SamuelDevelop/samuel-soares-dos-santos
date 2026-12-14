@@ -2,15 +2,11 @@
 import PageSection from "./PageSection";
 import ApresentationOptions from "../ApresentationOptions/ApresentationOptions";
 
-import prateleiraImage from "../../assets/images/prateleira.jpg"
-import projetosImage from "../../assets/images/projetos.jpg"
-import genericCodeImage from "../../assets/images/genericCode.jpg"
-import ImageSection from "../ImageSection/ImageSection";
-
 import { useEffect, useState } from "react";
 import Technologies from "../Technologies/Technologies";
 import { getPinnedSkills } from "@/service/fetch";
 import Tecnologia from "@/classes/Tecnologia";
+import { getAge } from "@/service/age";
 
 function HomePageSections(){
 
@@ -33,7 +29,7 @@ function HomePageSections(){
                     <h1>Olá Mundo! 👋</h1>
                     
                     <p>Eu Sou o Samuel,</p>
-                    <p>Tenho 17 anos e para mim é incrivel essa possibilidade de estar aqui, num site, interagindo com vocês.</p>
+                    <p>Tenho {getAge()} anos e para mim é incrivel essa possibilidade de estar aqui, num site, interagindo com vocês.</p>
                     <p>Aproveito que este é um ótimo momento para me apresentar a quem ainda não me conhece — e é exatamente isso que vou fazer agora!</p>
                     
                 </>
