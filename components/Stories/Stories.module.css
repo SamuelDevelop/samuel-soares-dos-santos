@@ -1,6 +1,6 @@
 .storyContainer{
     width: 100vw;
-    height: 100vh;
+    height: calc(100vh - 4.25rem);
     background-color: var(--background);
 
     display: flex;
@@ -26,6 +26,7 @@
 }
 
 .story{
+    position: relative;
     background-color: var(--surface);
     width:25%; height: 90%;
 
@@ -39,6 +40,32 @@
     align-items: center;
 
     padding: .5rem;
+}
+
+.storyNavigation {
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    width: 2.5rem;
+    height: 2.5rem;
+    display: grid;
+    place-items: center;
+    padding: 0;
+    border-color: var(--border);
+    background: var(--surface-elevated);
+    transform: translateY(-50%);
+}
+
+.storyNavigation:hover {
+    transform: translateY(-50%);
+}
+
+.previousStory {
+    left: 0.6rem;
+}
+
+.nextStory {
+    right: 0.6rem;
 }
 
 .storybody{
@@ -89,6 +116,10 @@
 }
 
 @media (max-width: 600px) {
+    .storyContainer {
+        height: calc(100vh - 3.75rem);
+    }
+
     .story{
         width:60%; height: 90%;
     }
@@ -104,5 +135,10 @@
 @media (max-width: 400px) {
     .story{
         width:90%; height: 90%;
+    }
+
+    .storyNavigation {
+        width: 2rem;
+        height: 2rem;
     }
 }

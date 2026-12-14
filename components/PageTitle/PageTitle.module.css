@@ -1,0 +1,22 @@
+.titleRow {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.backLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    flex-shrink: 0;
+    font-family: var(--fontGoogleSans);
+    font-size: 0.95rem;
+}
+
+@media (max-width: 480px) {
+    .titleRow {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.45rem;
+    }
+}

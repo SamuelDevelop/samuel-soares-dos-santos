@@ -4,6 +4,7 @@ import Footer from "@/components/Footer/Footer";
 import PageSection from "@/components/PageSection/PageSection";
 import Technologies from "@/components/Technologies/Technologies";
 import { getTecnologies } from "@/service/fetch";
+import PageTitle from "@/components/PageTitle/PageTitle";
 import { useEffect, useMemo, useState } from "react";
 
 function SkillsResume(){
@@ -47,7 +48,7 @@ function SkillsResume(){
             <PageSection 
                 children = {
                 <>
-                    <h1>Stack completo até o momento</h1>
+                    <PageTitle>Stack completo até o momento</PageTitle>
                     <Technologies 
                         tecnologias={allTecnologias}
                     />

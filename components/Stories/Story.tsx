@@ -2,8 +2,11 @@
 import { useEffect, useState } from "react";
 import styles from "./Stories.module.css";
 import Image from "next/image";
+import { useRouter } from "next/navigation";
+import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
 
 function Story() {
+    const router = useRouter();
     const stories = [
         {
             titulo: "🔥 Tecnologia mais usada:",
@@ -48,14 +51,37 @@ function Story() {
 
     const story = stories[index];
 
+    const moveStory = (direction: -1 | 1) => {
+        setProgress(0);
+        setIndex((current) => (current + direction + stories.length) % stories.length);
+    };
+
     return (
-        <section className={styles.story}>
+        <section className={styles.story} aria-label={`Story ${index + 1} de ${stories.length}`}>
             <div className={styles.progressBar}>
                 <div
                     className={styles.progress}
                     style={{ width: `${progress}%` }}
                 />
             </div>
+
+            <button
+                type="button"
+                className={`${styles.storyNavigation} ${styles.previousStory}`}
+                onClick={() => moveStory(-1)}
+                aria-label="Story anterior"
+            >
+                <FaChevronLeft />
+            </button>
+
+            <button
+                type="button"
+                className={`${styles.storyNavigation} ${styles.nextStory}`}
+                onClick={() => moveStory(1)}
+                aria-label="Próximo story"
+            >
+                <FaChevronRight />
+            </button>
 
             <div className={styles.storybody}>
                 <h1>{story.titulo}</h1>
@@ -69,7 +95,7 @@ function Story() {
 
                 <p>{story.descricao}</p>
 
-                <button>Voltar</button>
+                <button type="button" onClick={() => router.push("/")}>Voltar</button>
             </div>
         </section>
     );

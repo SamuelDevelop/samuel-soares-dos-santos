@@ -4,6 +4,7 @@ import Footer from "@/components/Footer/Footer";
 import PageSection from "@/components/PageSection/PageSection";
 import Technologies from "@/components/Technologies/Technologies";
 import { getTecnologies } from "@/service/fetch";
+import PageTitle from "@/components/PageTitle/PageTitle";
 import { useEffect, useState } from "react";
 
 function Skills(){
@@ -36,7 +37,7 @@ function Skills(){
             <PageSection 
                 children = {
                 <>
-                    <h1>Meu stack por área</h1>
+                    <PageTitle>Meu stack por área</PageTitle>
                     <p>Organizei minhas tecnologias por contexto de uso, para ficar mais fácil entender onde cada uma entra no meu dia a dia.</p>
                     <p>As seções abaixo separam frontend, backend, ferramentas, sistemas operacionais e conhecimentos básicos.</p>
                 </>

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import { ThemeProvider } from "@/components/Theme/ThemeProvider";
+import Header from "@/components/Header/Header";
 
 
 export const metadata: Metadata = {
@@ -48,7 +49,10 @@ export default function RootLayout({
       className={`${fonteGoogleSans.variable} ${fonteTitulos.variable}`}
     >
       <body>
-        <ThemeProvider>{children}</ThemeProvider>
+        <ThemeProvider>
+          <Header />
+          {children}
+        </ThemeProvider>
       </body>
     </html>
   );

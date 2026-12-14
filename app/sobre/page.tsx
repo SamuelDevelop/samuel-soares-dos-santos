@@ -1,8 +1,10 @@
+import PageTitle from "@/components/PageTitle/PageTitle";
+
 function Sobre(){
     return (
-        <>
-            <h1>Meu Sobre</h1>
-        </>
+        <main className="page-content">
+            <PageTitle>Meu Sobre</PageTitle>
+        </main>
     )
 }
 

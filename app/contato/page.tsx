@@ -1,8 +1,10 @@
+import PageTitle from "@/components/PageTitle/PageTitle";
+
 function Contato(){
     return (
-        <>
-            <h1>Meu contato</h1>
-        </>
+        <main className="page-content">
+            <PageTitle>Meu contato</PageTitle>
+        </main>
     )
 }
 

@@ -43,27 +43,3 @@
     border: 0.4rem solid var(--accent);
 }
 
-.themeSwitcher{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.65rem;
-}
-
-.themeSwitcherButtons{
-    display: flex;
-    gap: 0.5rem;
-    flex-wrap: wrap;
-    justify-content: center;
-}
-
-.themeButton,
-.activeThemeButton{
-    min-width: 6.5rem;
-}
-
-.activeThemeButton{
-    background-color: var(--accent);
-    border-color: var(--accent);
-    color: var(--accent-contrast);
-}
